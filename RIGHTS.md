@@ -1,0 +1,1 @@
+See LICENSE.txt for the applicable terms. Obtain Bob and Python dependencies separately under their own licenses.

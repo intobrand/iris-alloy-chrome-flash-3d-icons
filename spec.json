@@ -1,0 +1,88 @@
+{
+  "name": "iris-alloy-chrome-flash-3d-icons",
+  "version": "1.0.0",
+  "scope": {
+    "include": [
+      "symbolic SaaS operations",
+      "Web3 business concepts",
+      "AI product functions and states"
+    ],
+    "exclude": [
+      "unrelated consumer goods",
+      "literal hardware models",
+      "animals and plants",
+      "decorative marks",
+      "product logos"
+    ]
+  },
+  "coordinate_system": "Bob Z-up, -Y front; near world origin; same geometry and camera for both real optical setups",
+  "composition": "Compact 3D metaphor; important front-to-back layering, restrained bevels and one clear function. Typical long-side occupancy near 0.75; use judgment for semantic gaps.",
+  "delivery": "native RGBA + full original scene GLB, pipe, HDR, native JSON, separate matched preview and engineering record per edition",
+  "backgrounds": {
+    "Light": "sRGB [203,201,234] + x*[23,27,15] + y*[3,4,2], top-left origin, 0<=x,y<=1; display only",
+    "Dark": "#0A0B0F; display only"
+  },
+  "quality": {
+    "proof": {
+      "size": 256,
+      "spp": {
+        "A": 12,
+        "B": 16
+      }
+    },
+    "final": {
+      "size": 768,
+      "spp": {
+        "A": 80,
+        "B": 128
+      }
+    }
+  },
+  "preset_selection": "both unless explicitly single, with reason",
+  "presets": {
+    "A": {
+      "slug": "Iris-Alloy",
+      "theme": "Light",
+      "hdr": "Lilac-studio.hdr",
+      "hdr_sha256": "224886f27a9f83b22a8b78d4d2703923344eb8d6ceaa576b12666538844f3b96",
+      "bounces": 9,
+      "rig": [
+        "world(hdri=\"Lilac-studio.hdr\",strength=.98)",
+        "light(\"area\",at=(-2.9,-2.5,3.7),look=(0,0,.10),color=\"#edf0ff\",power=36,size=(2.7,1.5))",
+        "light(\"area\",at=(2.0,.6,2.35),look=(0,0,0),color=\"#f6dcec\",power=32,size=(.68,2.5))",
+        "light(\"area\",at=(-1.6,2.8,.95),look=(0,0,.15),color=\"#cfd7ff\",power=20,size=(1.15,2.35))"
+      ],
+      "render": "render(size=(768,768),spp=80,bounces=9,ground=false,transparent=true,tonemap=aces,denoise=true,lens=0,bloom=0,clamp=8,exposure=-.20,seed=37,threads=3)",
+      "materials": {
+        "inlay": "mat(\"White vitreous inlay\",color=\"#efedf1\",metallic=.12,roughness=.37,clearcoat=.08)",
+        "iris": "mat(\"Iris anodised aluminium\",color=\"#4c4a95\",color2=\"#969bd2\",shader=gradient,metallic=.925,roughness=.23,aniso=.25,clearcoat=.07)",
+        "optical": "mat(\"Smoked optical topcoat\",color=\"#f2edff\",transmission=.97,ior=1.38,roughness=.13,clearcoat=.035,depth=1.4)",
+        "pearl": "mat(\"Pearl nickel\",color=\"#c8c8d4\",metallic=.82,roughness=.315,aniso=.31,clearcoat=.065)",
+        "polished": "mat(\"Polished lilac alloy\",color=\"#b4b5ce\",metallic=.97,roughness=.174,aniso=.20,clearcoat=.04)",
+        "satin": "mat(\"Satin lavender aluminium\",color=\"#a3a6c6\",color2=\"#bcb3cc\",shader=gradient,metallic=.89,roughness=.305,aniso=.29,clearcoat=.045)",
+        "titanium": "mat(\"Violet titanium\",color=\"#504866\",metallic=.92,roughness=.235,aniso=.21,clearcoat=.04)"
+      }
+    },
+    "B": {
+      "slug": "Chrome-Flash",
+      "theme": "Dark",
+      "hdr": "black-ribbon.hdr",
+      "hdr_sha256": "baa4c2fca4a96917f2e01ff08c5ce14690710322881229f00bd563644772b685",
+      "bounces": 6,
+      "rig": [
+        "world(hdri=\"black-ribbon.hdr\",strength=1.05)",
+        "light(\"area\",at=(-2.7,-2.6,3.8),look=(0,0,0),power=5,size=(2.6,1.4))",
+        "light(\"area\",at=(2.8,1.6,1.8),look=(0,0,0),color=\"#edf3ff\",power=4,size=(.62,2.3))"
+      ],
+      "render": "render(size=(768,768),spp=128,bounces=6,ground=false,transparent=true,tonemap=aces,denoise=true,lens=0,bloom=0,clamp=8,seed=37,threads=3)",
+      "materials": {
+        "bright": "mat(\"Laser-bright silver\",color=\"#f3f5ff\",metallic=1,roughness=0.115)",
+        "nickel": "mat(\"Satin nickel\",color=\"#ccd3e0\",metallic=1,roughness=0.21)",
+        "platinum": "mat(\"Cold platinum\",color=\"#edf1fa\",metallic=1,roughness=0.155)",
+        "rhodium": "mat(\"Polished rhodium\",color=\"#eff3f8\",metallic=1,roughness=0.085)",
+        "ruthenium": "mat(\"Black ruthenium\",color=\"#444853\",metallic=1,roughness=0.22)",
+        "smoke": "mat(\"Smoke chrome\",color=\"#6d7382\",metallic=1,roughness=0.145)"
+      }
+    }
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "name": "iris-alloy-chrome-flash-3d-icons",
+  "version": "1.0.0",
+  "count": 20,
+  "models": [
+    {
+      "slug": "wallet",
+      "files": {
+        "dark": "assets/png/dark/wallet.png",
+        "light": "assets/png/light/wallet.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "pay-receipt",
+      "files": {
+        "dark": "assets/png/dark/pay-receipt.png",
+        "light": "assets/png/light/pay-receipt.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "vault",
+      "files": {
+        "dark": "assets/png/dark/vault.png",
+        "light": "assets/png/light/vault.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "balance-scales",
+      "files": {
+        "dark": "assets/png/dark/balance-scales.png",
+        "light": "assets/png/light/balance-scales.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "shopping-cart",
+      "files": {
+        "dark": "assets/png/dark/shopping-cart.png",
+        "light": "assets/png/light/shopping-cart.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "to-do-list",
+      "files": {
+        "dark": "assets/png/dark/to-do-list.png",
+        "light": "assets/png/light/to-do-list.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "business-analytics",
+      "files": {
+        "dark": "assets/png/dark/business-analytics.png",
+        "light": "assets/png/light/business-analytics.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "cloud-infrastructure",
+      "files": {
+        "dark": "assets/png/dark/cloud-infrastructure.png",
+        "light": "assets/png/light/cloud-infrastructure.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "payment",
+      "files": {
+        "dark": "assets/png/dark/payment.png",
+        "light": "assets/png/light/payment.png"
+      },
+      "category": "finance"
+    },
+    {
+      "slug": "smart-contract",
+      "files": {
+        "dark": "assets/png/dark/smart-contract.png",
+        "light": "assets/png/light/smart-contract.png"
+      },
+      "category": "web3"
+    },
+    {
+      "slug": "blockchain-network",
+      "files": {
+        "dark": "assets/png/dark/blockchain-network.png",
+        "light": "assets/png/light/blockchain-network.png"
+      },
+      "category": "web3"
+    },
+    {
+      "slug": "digital-token",
+      "files": {
+        "dark": "assets/png/dark/digital-token.png",
+        "light": "assets/png/light/digital-token.png"
+      },
+      "category": "web3"
+    },
+    {
+      "slug": "ai-assistant",
+      "files": {
+        "dark": "assets/png/dark/ai-assistant.png",
+        "light": "assets/png/light/ai-assistant.png"
+      },
+      "category": "AI"
+    },
+    {
+      "slug": "neural-network",
+      "files": {
+        "dark": "assets/png/dark/neural-network.png",
+        "light": "assets/png/light/neural-network.png"
+      },
+      "category": "AI"
+    },
+    {
+      "slug": "ai-model",
+      "files": {
+        "dark": "assets/png/dark/ai-model.png",
+        "light": "assets/png/light/ai-model.png"
+      },
+      "category": "AI"
+    },
+    {
+      "slug": "ai-generation",
+      "files": {
+        "dark": "assets/png/dark/ai-generation.png",
+        "light": "assets/png/light/ai-generation.png"
+      },
+      "category": "AI"
+    },
+    {
+      "slug": "workflow-automation",
+      "files": {
+        "dark": "assets/png/dark/workflow-automation.png",
+        "light": "assets/png/light/workflow-automation.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "api-integration",
+      "files": {
+        "dark": "assets/png/dark/api-integration.png",
+        "light": "assets/png/light/api-integration.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "data-security",
+      "files": {
+        "dark": "assets/png/dark/data-security.png",
+        "light": "assets/png/light/data-security.png"
+      },
+      "category": "operations"
+    },
+    {
+      "slug": "user-access",
+      "files": {
+        "dark": "assets/png/dark/user-access.png",
+        "light": "assets/png/light/user-access.png"
+      },
+      "category": "operations"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "01-wallet",
+      "parts": 16,
+      "geometry_path": "examples/01-wallet.bobpart",
+      "geometry_mime": "text/plain",
+      "camera_path": "examples/01-wallet.camera.json",
+      "camera_mime": "application/json",
+      "dimensions_of_native_renders": [
+        768,
+        768
+      ],
+      "actual_approved_rgba_sha256": {
+        "A": "12ef6577c50401cd695bc60de4babc230f7d5407d1f311c15115da9ad2f645c4",
+        "B": "efb97668d10e755cb007d8b084201c2c6f4b982ec44e7053d4ac528ef4e31461"
+      }
+    },
+    {
+      "id": "06-to-do-list",
+      "parts": 26,
+      "geometry_path": "examples/06-to-do-list.bobpart",
+      "geometry_mime": "text/plain",
+      "camera_path": "examples/06-to-do-list.camera.json",
+      "camera_mime": "application/json",
+      "dimensions_of_native_renders": [
+        768,
+        768
+      ],
+      "actual_approved_rgba_sha256": {
+        "A": "b9745e2ed17748929a295c3d84305102a264172e2675196a453e68aa6ab0449c",
+        "B": "648361ba21c3948e2d1797610853f2f6e3df0fe8caffb047baabd81ddcb2419c"
+      }
+    }
+  ],
+  "reference_sheet": {
+    "path": "examples/anchor-pair.jpg",
+    "type": "image/jpeg",
+    "dimensions": [
+      480,
+      480
+    ],
+    "columns": [
+      "Wallet",
+      "To-do list"
+    ],
+    "rows": [
+      "Iris Alloy",
+      "Chrome Flash"
+    ]
+  },
+  "preset_spec": "spec.json"
+}
