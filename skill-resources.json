@@ -1,0 +1,126 @@
+{
+  "name": "iris-alloy-chrome-flash-3d-icons",
+  "version": "1.0.0",
+  "scope": "All Skill files except this index, relative to SKILL.md",
+  "files": [
+    {
+      "id": "resource:LICENSE.txt",
+      "path": "LICENSE.txt",
+      "media_type": "text/plain",
+      "bytes": 1181,
+      "sha256": "c6df5d992dbf1edaa71e8e6d67914fdb01a070f13d708746be69d441b22c2064"
+    },
+    {
+      "id": "resource:README.md",
+      "path": "README.md",
+      "media_type": "text/markdown",
+      "bytes": 7059,
+      "sha256": "e7bf668a3ba761242ab42f582693e0ed2cfbc31a8e9343355b61bb142394576e"
+    },
+    {
+      "id": "resource:RIGHTS.md",
+      "path": "RIGHTS.md",
+      "media_type": "text/markdown",
+      "bytes": 113,
+      "sha256": "e2026369b5c0ec3a238d0885470fa61d3d805226ccf903fd1fd3a1e761527f59"
+    },
+    {
+      "id": "resource:SKILL.md",
+      "path": "SKILL.md",
+      "media_type": "text/markdown",
+      "bytes": 8032,
+      "sha256": "3d57144c5e78a864a440ffbecb69bc9fc136818d8d876efbf6c65e6cbd30c7e6"
+    },
+    {
+      "id": "resource:examples/01-wallet.bobpart",
+      "path": "examples/01-wallet.bobpart",
+      "media_type": "application/octet-stream",
+      "bytes": 46773,
+      "sha256": "3981945b4cee25ab9ffd0f2a35a473d270401750d788b4ea45b56d01cef88b45"
+    },
+    {
+      "id": "resource:examples/01-wallet.camera.json",
+      "path": "examples/01-wallet.camera.json",
+      "media_type": "application/json",
+      "bytes": 114,
+      "sha256": "45a74facc305ddf7158e381f36f603fe2a593e81da0d7b0ac048deda51ee9886"
+    },
+    {
+      "id": "resource:examples/06-to-do-list.bobpart",
+      "path": "examples/06-to-do-list.bobpart",
+      "media_type": "application/octet-stream",
+      "bytes": 128080,
+      "sha256": "622f788463f95b1eafe518807de1e106a234e42e83a985a730335f9f4c41d048"
+    },
+    {
+      "id": "resource:examples/06-to-do-list.camera.json",
+      "path": "examples/06-to-do-list.camera.json",
+      "media_type": "application/json",
+      "bytes": 111,
+      "sha256": "6b8a8e61c9c76cbbd132ba8b759618a7a21737dd71679d3102a70f12ee926248"
+    },
+    {
+      "id": "resource:examples/README.md",
+      "path": "examples/README.md",
+      "media_type": "text/markdown",
+      "bytes": 1009,
+      "sha256": "08e57dbda0250897d8454c254aad7f9806c0780dfd10790f9c532e53ad342d01"
+    },
+    {
+      "id": "resource:examples/anchor-pair.jpg",
+      "path": "examples/anchor-pair.jpg",
+      "media_type": "image/jpeg",
+      "bytes": 37028,
+      "sha256": "82faec469b02b4761246ec8c5a8e438a075c3478fd59abeea45868edfaecf719"
+    },
+    {
+      "id": "resource:references/delivery.md",
+      "path": "references/delivery.md",
+      "media_type": "text/markdown",
+      "bytes": 1574,
+      "sha256": "c3af48073c9e6d8ecbdafcd7155159d2427e04a9810bddcbc6c0790971408a86"
+    },
+    {
+      "id": "resource:references/presets.md",
+      "path": "references/presets.md",
+      "media_type": "text/markdown",
+      "bytes": 2104,
+      "sha256": "2c337cc1529604c706d4bc67093ec6f2e49e0afe942f69656f870d377b21afa3"
+    },
+    {
+      "id": "resource:runtime/build.py",
+      "path": "runtime/build.py",
+      "media_type": "text/x-python",
+      "bytes": 4615,
+      "sha256": "069754bda5a28f86998e8848ce5e6f9a5f814d589bbd4a6a6f313080a02e125e"
+    },
+    {
+      "id": "resource:runtime/check.py",
+      "path": "runtime/check.py",
+      "media_type": "text/x-python",
+      "bytes": 5500,
+      "sha256": "bd55c20605ff3697918226de0092c17be377308b1e2259f6a4f4a2b941ecb7a0"
+    },
+    {
+      "id": "resource:runtime/rigs/Lilac-studio.hdr",
+      "path": "runtime/rigs/Lilac-studio.hdr",
+      "media_type": "application/octet-stream",
+      "bytes": 1191985,
+      "sha256": "224886f27a9f83b22a8b78d4d2703923344eb8d6ceaa576b12666538844f3b96"
+    },
+    {
+      "id": "resource:runtime/rigs/black-ribbon.hdr",
+      "path": "runtime/rigs/black-ribbon.hdr",
+      "media_type": "application/octet-stream",
+      "bytes": 1191985,
+      "sha256": "baa4c2fca4a96917f2e01ff08c5ce14690710322881229f00bd563644772b685"
+    },
+    {
+      "id": "resource:spec.json",
+      "path": "spec.json",
+      "media_type": "application/json",
+      "bytes": 4451,
+      "sha256": "c4e8f273d41aa67d4f619e1054d9d39b6e72e879c9a09cc873d4516bf7abf1cd"
+    }
+  ]
+}

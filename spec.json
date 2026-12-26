@@ -17,7 +17,7 @@
   },
   "coordinate_system": "Bob Z-up, -Y front; near world origin; same geometry and camera for both real optical setups",
   "composition": "Compact 3D metaphor; important front-to-back layering, restrained bevels and one clear function. Typical long-side occupancy near 0.75; use judgment for semantic gaps.",
-  "delivery": "native RGBA + full original scene GLB, pipe, HDR, native JSON, separate matched preview and engineering record per edition",
+  "delivery": "Project PNG or PNG + GLB on request. Preserve editable scenes and QA separately.",
   "backgrounds": {
     "Light": "sRGB [203,201,234] + x*[23,27,15] + y*[3,4,2], top-left origin, 0<=x,y<=1; display only",
     "Dark": "#0A0B0F; display only"
@@ -84,5 +84,21 @@
         "smoke": "mat(\"Smoke chrome\",color=\"#6d7382\",metallic=1,roughness=0.145)"
       }
     }
+  },
+  "cycles_trial": {
+    "width_m": 2,
+    "normalized_area_watts_in_rig_order": {
+      "A": [
+        360,
+        320,
+        200
+      ],
+      "B": [
+        50,
+        40
+      ]
+    },
+    "view": "ACES or Filmic",
+    "calibrate_against": "examples/anchor-pair.jpg"
   }
 }

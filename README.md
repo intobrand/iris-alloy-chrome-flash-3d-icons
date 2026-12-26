@@ -1,16 +1,33 @@
-# Iris Alloy / Chrome Flash · 3D Icons
+# Iris Alloy & Chrome Flash 3D Icons
 
-[Preview Iris Alloy & Chrome Flash 3D Icons](https://intobrand.design/3d/iris-alloy-chrome-flash) · 20 designs · v1.0.0
+Product v1.0.0 · 20 designs · [Preview the collection](https://intobrand.design/3d/iris-alloy-chrome-flash) · [Download all 20 designs](https://intobrand.design/iris-alloy-chrome-flash-assets.zip)
 
-Install this skill:
+Create two metal finishes from one geometry and camera. The website collection contains 20 paired designs (40 PNGs).
+
+## Install the design skill
 
 ```sh
 npx skills add intobrand/iris-alloy-chrome-flash-3d-icons
 ```
 
-Commercial end use is allowed under the [intobrand Free Commercial License](LICENSE.txt). Do not resell or redistribute the files as a standalone asset pack.
+Open [SKILL.md](SKILL.md) with your concept, target size and output folder. The installation includes the [style specification](spec.json) and [indexed resources](skill-resources.json). Download the finished collection separately from intobrand.design.
 
-A portable design skill for static business symbols: two real metal/lighting systems, one editable geometry and camera per subject. The skill directory is self-contained; Bob itself is a separate runtime. Place the extracted `iris-alloy-chrome-flash-3d-icons/` directory in the skill directory of your chosen agent, or open its [SKILL.md](SKILL.md) directly. No sign-in, cloud provider, network service, or parent package is required by the renderer once dependencies are installed.
+## Renderer and delivery
+This is a renderer-agnostic PBR construction guide. Designers can use any PBR + HDRI tool, including Blender, Cinema 4D, Houdini or Maya.
+1. Agents first check `blender --version`, then `/Applications/Blender.app/Contents/MacOS/Blender` on macOS. Prefer Blender's headless CLI, Cycles and native glTF 2.0 export.
+2. Otherwise check installed scriptable engines such as Bob (`bob version`, `bob spec`, then `bob eval --scene` for the complete scene) or a user-specified renderer.
+3. If none works, offer [Blender](https://www.blender.org/download/) (macOS: `brew install --cask blender`) or [Bob v1.0.3](https://github.com/bndrwe/bob/releases/tag/v1.0.3). Wait for approval. Never simulate a 3D result with flat artwork.
+Bob is [MIT licensed](https://github.com/bndrwe/bob/blob/v1.0.3/LICENSE). The release has one executable, `bob-linux-x86_64`. On Linux x86-64 download it with SHA256SUMS, run `sha256sum -c SHA256SUMS` before `chmod +x bob-linux-x86_64`, then place it on PATH as `bob`. See [platform instructions](https://github.com/bndrwe/bob/blob/v1.0.3/README.md) for Docker on macOS or WSL on Windows. No renderer is bundled.
+
+For project work, deliver PNG or PNG + GLB as requested in the project directory. Keep the installed Skill unchanged. For a collection release update the separate asset manifest, version, README and license.
+
+In Blender use Cycles with Film Transparent and RGBA output. Set Z-up, front -Y and the camera and main light on the -Y side looking toward the origin. Keep geometry and camera fixed. Use the HDR environments under runtime/rigs/ with the strengths in spec.json. These are reflection environments, not dye ramps.
+
+At roughly 2 m subject width start with normalized rectangular area lights in spec order. For Iris use 36:32:20 (try 360, 320, 200 W). For Chrome use 5:4 (try 50, 40 W). These trial powers are not measured conversions. Prefer ACES, use Filmic if unavailable. Adjust overall intensity against examples/anchor-pair.jpg without clipping the chrome highlights. Inspect both finishes before exporting binary glTF with embedded resources if requested.
+
+The included Python tools implement the optional Bob workflow only.
+
+## Optional Bob workflow
 
 **Tested runtime:** Linux x86_64; Bob 1.0.3 (run `bob version`), Python 3.10+ and Pillow. Bob's tested Linux executable SHA-256 is `ebcb7e79f46af209b80297e2a1a88e5ee8f0501f206c194c0f1b3a894f70bc2a`; obtain the correct build from the [Bob release](https://github.com/bndrwe/bob/releases/tag/v1.0.3). No runtime program is bundled. Install Pillow if the Python environment does not already have it. No other Python package is needed.
 
@@ -42,3 +59,7 @@ bob eval --scene --json --out MODEL.glb --render MODEL.png MODEL.pipe > MODEL.js
 Replace MODEL with the exact filename stem. Do not omit `--scene`: an apparently complete PNG can accompany a GLB containing only the last part. Keep the HDR beside its pipe. For manually run scenes, copy the resulting PNG to the matching `PNG/Light` or `PNG/Dark` and run the checker. Scene and delivery trees are described in [the output contract](references/delivery.md).
 
 The original GLB preserves real geometry and base PBR. Some viewers omit Bob procedural anisotropy, gradients or the studio; their preview will not necessarily match the original PNG. HDR and exposure affect reflections during rendering. RGBA alpha is coverage, not an instruction for recomputing refraction on arbitrary backgrounds. See [RIGHTS.md](RIGHTS.md).
+
+## License
+
+See [LICENSE.txt](LICENSE.txt) for commercial use and redistribution terms. Showcase banners and editable layouts are excluded.
